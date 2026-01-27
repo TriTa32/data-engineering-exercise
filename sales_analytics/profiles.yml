@@ -1,0 +1,13 @@
+sales_analytics:
+  outputs:
+    dev:
+      dbname: data_engineering_exercise
+      host: postgres
+      port: 5432
+      pass: airflow
+      schema: staging
+      threads: 4
+      type: postgres
+      user: airflow
+      keepalives_idle: 0
+  target: dev
