@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_sales_data
+    description: Staging layer for sales data
+    columns:
+      - name: id
+        description: Product ID
+        tests:
+          - unique
+          - not_null
+
+  - name: sales_by_category
+    description: Sales aggregated by product category
+    columns:
+      - name: category
+        description: Product category
+        tests:
+          - not_null
