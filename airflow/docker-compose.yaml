@@ -80,7 +80,7 @@ x-airflow-common:
     - ${AIRFLOW_PROJ_DIR:-.}/config:/opt/airflow/config
     - ${AIRFLOW_PROJ_DIR:-.}/plugins:/opt/airflow/plugins
     - ${AIRFLOW_PROJ_DIR:-.}/requirements.txt:/requirements.txt
-    - ${AIRFLOW_PROJ_DIR:-.}/data:/opt/airflow/data
+    - C:\Users\HP\Documents\Dang\PTN AI TRAINING\data-engineering-exercise\data:/opt/airflow/data
     - C:\Users\HP\Documents\Dang\PTN AI TRAINING\data-engineering-exercise\sales_analytics:/opt/airflow/dbt/sales_analytics
     - C:\Users\HP\.dbt\profiles.yml:/home/airflow/.dbt/profiles.yml
   user: "${AIRFLOW_UID:-50000}:0"

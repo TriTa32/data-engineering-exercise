@@ -9,7 +9,19 @@ models:
         tests:
           - unique
           - not_null
-
+      - name: product_name
+        description: Name of the product
+        tests:
+          - not_null
+      - name: price
+        description: Price of the product
+        tests:
+          - not_null
+      - name: sale_date
+        description: Date of the sale
+        tests:
+          - not_null
+          
   - name: sales_by_category
     description: Sales aggregated by product category
     columns:
@@ -17,4 +29,7 @@ models:
         description: Product category
         tests:
           - not_null
+      
+
+  
           

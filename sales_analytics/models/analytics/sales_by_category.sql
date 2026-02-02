@@ -10,4 +10,4 @@ SELECT
     SUM(quantity_sold) AS total_quantity
 FROM {{ ref('stg_sales_data') }}
 GROUP BY category
-ORDER BY total_revenue DESC
+ORDER BY total_revenue DESC 
